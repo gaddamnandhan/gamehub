@@ -5,13 +5,13 @@
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.cocaflix</groupId>
-    <artifactId>cocaflix</artifactId>
+    <groupId>com.gamehub</groupId>
+    <artifactId>gamehub</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
 
-    <name>Cocaflix</name>
-    <description>Netflix-style streaming UI project</description>
+    <name>GameHub</name>
+    <description>Gaming-style streaming UI project</description>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
@@ -20,7 +20,7 @@
     </properties>
 
     <dependencies>
-        <!-- Servlet API (needed for WAR deployment on Tomcat) -->
+        <!-- Servlet API for WAR deployment -->
         <dependency>
             <groupId>javax.servlet</groupId>
             <artifactId>javax.servlet-api</artifactId>
@@ -35,10 +35,17 @@
             <version>2.3.3</version>
             <scope>provided</scope>
         </dependency>
+
+        <!-- JSTL (useful for dynamic JSP pages) -->
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>jstl</artifactId>
+            <version>1.2</version>
+        </dependency>
     </dependencies>
 
     <build>
-        <finalName>cocaflix</finalName>
+        <finalName>gamehub</finalName>
         <plugins>
             <!-- WAR packaging plugin -->
             <plugin>

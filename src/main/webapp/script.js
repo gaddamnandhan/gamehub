@@ -1,54 +1,41 @@
-const movies = [
+const games = [
   {
-    title: "The Batman",
-    img: "https://pelikulamania.com/wp-content/uploads/2022/02/The-Batman-2024-1024x683.jpeg",
+    title: "Elden Ring",
+    img: "https://th.bing.com/th/id/OIP.R8VgxG-LNWa6m_2a1HXolwHaEK?w=279&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
   },
   {
-    title: "Spider-Man: No Way Home",
-    img: "https://images.justwatch.com/poster/300177312/s718/spider-man-no-way-home.jpg",
+    title: "God of War: Ragnarok",
+    img: "https://th.bing.com/th?id=OIF.30U3Fu%2fEQGeA8VslLDxIdw&w=320&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
   },
   {
-    title: "Top Gun: Maverick",
-    img: "https://ts2.mm.bing.net/th?id=OIP.-Yknjjiimy8LkMxPwrXYjwHaJQ&pid=15.1&o=7&rm=3",
+    title: "FIFA 23",
+    img: "https://th.bing.com/th/id/OIP.iFQwnPFWJtRYSWyvDvGTDwHaEJ?w=318&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
   },
   {
-    title: "Avatar: The Way of Water",
-    img: "https://ts4.mm.bing.net/th?id=OIP.zSiUb-3ZIW9AtF0k4-4uzQHaK_&pid=15.1&o=7&rm=3",
+    title: "Call of Duty: Modern Warfare II",
+    img: "https://th.bing.com/th/id/OIP.A_gv8NcRi0yxShhsQowiiQHaJP?w=141&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
   },
   {
-    title: "M3gan",
-    img: "https://amazingstories.com/wp-content/uploads/2023/02/Figure-1-M3GAN-Poster-CENTER.jpg",
-  },
-  {
-    title: "Everything Everywhere All at Once",
-    img: "https://www.antiquesboutique.com/upload/images/shopprod/159790/everything-everywhere-all-at-once-1-sheet-film-movie-poster-james-jean_159790_pic1_size1.jpg",
-  },
-  {
-    title: "Teen Wolf: The Movie",
-    img: "https://image.tmdb.org/t/p/original/kvw5jYWp01zwv5yXSqd3VnumS1m.jpg",
-  },
-  {
-    title: "Mission Majnu",
-    img: "https://i.gadgets360cdn.com/large/mission_majnu_poster_2_1674044945384.jpg",
+    title: "Minecraft",
+    img: "https://th.bing.com/th/id/OIP.lZIMzeGro_mjNkcU5lgXaAAAAA?w=176&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
   },
 ];
 
-const popularRow = document.getElementById("popular");
+const trendingRow = document.getElementById("trending");
 
-movies.forEach((movie) => {
+games.forEach((game) => {
   const div = document.createElement("div");
   div.className = "poster";
 
   const img = document.createElement("img");
-  img.src = movie.img;
-  img.alt = movie.title;
+  img.src = game.img;
+  img.alt = game.title;
 
   const caption = document.createElement("p");
-  caption.innerText = movie.title;
+  caption.innerText = game.title;
   caption.style.textAlign = "center";
-  caption.style.marginTop = "5px";
 
   div.appendChild(img);
   div.appendChild(caption);
-  popularRow.appendChild(div);
+  trendingRow.appendChild(div);
 });
